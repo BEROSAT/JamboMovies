@@ -8,7 +8,10 @@
   "live_url":"https://mytimefrance-rakuten-samsung.amagi.tv/playlist.m3u8",
   "thumbnail":"https://od.lk/s/M18yODYzNTkzODRf/mytimemovie.jpeg",
   "categorie":"MOVIES"
-  },
+  }
+}
+
+  
  "1":{ 
   "id":"2",
   "name":"HBO TV",
@@ -18,7 +21,7 @@
   "thumbnail":"https://od.lk/s/NDZfNzgwNzc1NTBf/HBO.jpg",
   "categorie":"MOVIES"
   }
-}
+
 
 
   "2":{ 
@@ -408,5 +411,5 @@
   "thumbnail": "https://od.lk/s/NDZfODg1NzE4MDRf/cinelife.png",
   "categorie": "MOVIES"
   }
-}
+
 
