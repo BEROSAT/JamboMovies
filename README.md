@@ -8,7 +8,10 @@
   "live_url":"https://mytimefrance-rakuten-samsung.amagi.tv/playlist.m3u8",
   "thumbnail":"https://od.lk/s/M18yODYzNTkzODRf/mytimemovie.jpeg",
   "categorie":"MOVIES"
-  },
+  }
+}
+
+
   "2":{
   "id":"12",
   "name":"KINOISERIE TV",
