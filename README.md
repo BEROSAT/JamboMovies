@@ -2,14 +2,16 @@
 {
   "0":{
   "id":"0",
-  "name":"MYTIME MOVIES",
+  "name":"FILAMU TV",
   "number":"601",
-  "description":"601",
-  "live_url":"https://mytimefrance-rakuten-samsung.amagi.tv/playlist.m3u8",
-  "thumbnail":"https://od.lk/s/M18yODYzNTkzODRf/mytimemovie.jpeg",
+  "description":"Filamu TV est une chaîne de télévision spécialisée dans la promotion du cinéma, des séries et de la musique locale. Elle met en lumière les talents à travers une programmation riche, captivante et 100% culturelle. 🎬 Au cœur de la culture, diffuse gratuitement des films, séries, documentaires et clips musicaux produits localement, tout en offrant un espace aux jeunes créateurs et artistes pour faire rayonner leur art à l’échelle nationale et internationale.",
+  "live_url":"https://stream.berosat.live/hls/filamu-tv/filamu-tv.m3u8",
+  "thumbnail":"https://od.lk/thumb/M18zMzA5NDg0MjJf",
   "categorie":"MOVIES"
   }
 }
+
+
 
 
   "2":{
