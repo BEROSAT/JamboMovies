@@ -8,6 +8,15 @@
   "live_url":"https://stream.berosat.live/hls/filamu-tv/filamu-tv.m3u8",
   "thumbnail":"https://od.lk/thumb/M18zMzA5NDg0MjJf",
   "categorie":"MOVIES"
+  },
+  "1":{
+  "id":"1",
+  "name":"LOLLYWOOD HD TV",
+  "number":"601",
+  "description":"LOLLYWOOD HD TV est une chaîne de télévision spécialisée dans la promotion du cinéma, des séries et de la musique locale du Haut-Katanga, en particulier de la ville de Lubumbashi. Elle met en lumière les talents congolais à travers une programmation riche, captivante et 100% culturelle. 🎬 Au cœur de la culture lushoise, LOLLYWOOD HD TV diffuse gratuitement des films, séries, documentaires et clips musicaux produits localement, tout en offrant un espace aux jeunes créateurs et artistes pour faire rayonner leur art à l’échelle nationale et internationale.",
+  "live_url":"https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+  "thumbnail":"https://od.lk/thumb/M18zMzA5NDg0MjRf",
+  "categorie":"MOVIES"
   }
 }
 
