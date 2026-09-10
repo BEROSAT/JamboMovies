@@ -8,7 +8,10 @@
   "live_url":"https://stream.berosat.live/hls/filamu-tv/filamu-tv.m3u8",
   "thumbnail":"https://od.lk/thumb/M18zMzA5NDg0MjJf",
   "categorie":"MOVIES"
-  },
+  }
+}
+
+  
   "1":{
   "id":"1",
   "name":"CINE MAX",
