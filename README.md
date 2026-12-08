@@ -17,6 +17,15 @@
   "live_url":"https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
   "thumbnail":"https://od.lk/thumb/M18zMzA5NDg0MjRf",
   "categorie":"MOVIES"
+  },
+  "2":{
+  "id":"2",
+  "name":"BERO NOVELAS",
+  "number":"601",
+  "description":"Bero Novelas télévision est une chaîne 100% séries mexicaine, Brésilienne, Philippines et autres pour votre divertissement,   Nous sommes sur BERO TV, AFREE SAT, BERO SAT et autres plateformes IPTV",
+  "live_url":"https://pro-iptv.berosat.live/hls/bero-novelas/index.m3u8",
+  "thumbnail":"https://od.lk/thumb/M18zNDA0ODg1NjdfMXJzT3o",
+  "categorie":"MOVIES"
   }
 }
 
